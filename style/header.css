@@ -1,0 +1,146 @@
+.header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  background-color: white;
+  height: 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+.burger {
+  height: 23px;
+  margin: 0 30px 0 30px;
+  cursor: pointer;
+}
+.logo {
+  height: 22px;
+  cursor: pointer;
+}
+.left-section {
+  display: flex;
+  align-items: center;
+  width: 180px;
+  margin-right: 64px;
+}
+.middle-section {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  margin-right: 28px;
+}
+.finder {
+  width: 100%;
+  max-width: 360px;
+  height: 36px;
+  flex: 1;
+  margin: 0;
+  border: 1px solid lightgray;
+  font-size: 16px;
+  box-shadow: inset 1px 2px 1px rgba(0,0,0,0.05);
+}
+.finder::placeholder {
+  padding-left: 14px;
+  font-size: 16px;
+  color: gray;
+  font-family: Roboto;
+}
+.finder-glass {
+  width: 60px;
+  height: 40px;
+  margin: 0;
+  border: 1px solid lightgray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  cursor: pointer;
+}
+.swv {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.icon-1 {
+  height: 24px;
+}
+.icon-2 {
+  height: 23px;
+}
+.right-section {
+  display: flex;
+  align-items: center;
+}
+.app {
+  height: 26px;
+  margin-right: 20px;
+  cursor: pointer;
+}
+.right-tool {
+  height: 26px;
+  cursor: pointer;
+}
+.create {
+  height: 24px;
+  margin-right: 20px;
+  cursor: pointer;
+}
+.profile {
+  height: 32px;
+  margin-right: 20px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+.nested {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nested:hover .search {
+  opacity: 1;
+}
+.nested-in {
+  position: absolute;
+  top: -2px;
+  right: -3px;
+  background-color: rgb(198, 4, 4);
+  color: white;
+  width: 16px;
+  height: 16px;
+  border-radius: 8px;
+  font-size: 11px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Roboto;
+}
+.tooltips {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tooltips:hover .search {
+  opacity: 1;
+}
+.search {
+  position: absolute;
+  bottom: -28px;
+  font-size: 12px;
+  background-color: lightgray;
+  padding: 3px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+  white-space: nowrap;
+}
